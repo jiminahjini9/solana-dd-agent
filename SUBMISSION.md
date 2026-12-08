@@ -7,8 +7,8 @@ Prizes (this track): 1st $3,000 USDC + 1-yr CoinGecko Lite · 2nd $2,000 USDC + 
 ## Exact requirements (from the listing, verified 8 Dec 2026)
 
 - [ ] Working product built during the hackathon; CoinGecko API data is a **core** part; uses **Solana** meaningfully (onchain data). ✅ this repo
-- [ ] **Public GitHub repo** (link submitted)
-- [ ] **Live app/demo link** — for an agent with no UI, link the repo (listing explicitly allows this)
+- [x] **Public GitHub repo** (link submitted) — https://github.com/jiminahjini9/solana-dd-agent (pushed 8 Dec 2026, commit 3357c5d)
+- [x] **Live app/demo link** — repo URL above (agent with no UI; listing explicitly allows this)
 - [ ] **Demo video ≤ 3 minutes**, YouTube/Loom/X, viewable by anyone with the link
 - [x] **README** with: setup steps + `.env.example` (no real keys) ✅ · "How CoinGecko API is used" ✅ · "How Solana is used" ✅ · **3 screenshots** ✅ (`docs/screenshots/`: live BONK run, risk summary, tests passing) · (existing-project note N/A — built fresh 8 Dec)
 - [ ] CoinGecko attribution wherever data is shown ✅ (in README + every memo)
@@ -21,7 +21,7 @@ Prizes (this track): 1st $3,000 USDC + 1-yr CoinGecko Lite · 2nd $2,000 USDC + 
 1. Project name: **Solana Token Due-Diligence Agent**
 2. Track: AI Agents with CoinGecko Data (this listing)
 3. Description: paste the draft below
-4. GitHub repo URL (public)
+4. GitHub repo URL (public): https://github.com/jiminahjini9/solana-dd-agent
 5. Demo/app link: repo URL (agent, no UI) — or a hosted memo demo if added
 6. Demo video URL (≤3 min, public/unlisted-but-viewable)
 7. Team members / X handles (team name on X)
@@ -60,7 +60,7 @@ Team name suggestion: **ali** solo, or a team name like "LongTail DD" — the Ea
 
 ## Pre-submit final checks
 
-- [ ] Repo is **public**; README renders; `.env.example` present; **no real key anywhere** (`git log -p | grep -i "api.key\|CG-"` sanity check)
+- [x] Repo is **public**; README renders; `.env.example` present; **no real key anywhere** — verified 8 Dec 2026: secret scan clean (only header names + placeholder), remote tree matches local source 43/43 files, README screenshots render on the public page
 - [x] Clone the public repo fresh and run mock mode + tests from the README alone (judge test) — done locally 8 Dec: mock bonk/risk/mint + 19 tests pass from README commands
 - [x] 3 screenshots added to README (live BONK run, risk summary with CRITICAL flag, tests passing)
 - [ ] Video link opens in incognito; length ≤ 3:00
@@ -76,9 +76,10 @@ Team name suggestion: **ali** solo, or a team name like "LongTail DD" — the Ea
 - [x] Solana RPC `getAccountInfo` live (authorities revoked/none for both); `getTokenLargestAccounts` throttled by keyless public RPCs from this network → concentration marked unavailable/unscored in memos
 - [x] 19 tests passing; fresh-clone judge simulation passed from README commands
 - [x] 3 README screenshots rendered (`docs/screenshots/`)
+- [x] Public GitHub repo created and code pushed: https://github.com/jiminahjini9/solana-dd-agent (43 files, head commit 3357c5d91b76b13a4f5f910dd0e873a8b8a7f646; empty-repo bootstrap put README in commit 967bfee, full tree in the head commit). Remote tree verified identical to local source; public page renders README + screenshots.
 
 **Remaining — ali only:**
-1. Create the public GitHub repo (Karina pushes the code for ali's review)
+1. ~~Create the public GitHub repo~~ — done 8 Dec 2026 (above); ali reviews the repo
 2. Post the X build-in-public post (draft above)
 3. Record/upload the ≤3 min demo video (script above)
 4. Final submit click on Superteam Earn before 15 Dec 23:59 UTC
