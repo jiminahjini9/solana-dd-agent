@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solana-dd-agent"
+version = "0.1.0"
+description = "Autonomous Solana token due-diligence agent: CoinGecko data + Solana RPC, grounded memos with cited figures"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dd-agent = "dd_agent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

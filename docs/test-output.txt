@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/ddvenv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hatch/workspace/cari-uang/longtail-20261208
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 19 items
+
+tests/test_agent.py::test_client_mock_resolution PASSED                  [  5%]
+tests/test_agent.py::test_client_mock_data_shapes PASSED                 [ 10%]
+tests/test_agent.py::test_memo_generation_on_fixture PASSED              [ 15%]
+tests/test_agent.py::test_memo_by_mint_address PASSED                    [ 21%]
+tests/test_agent.py::test_risky_fixture_is_flagged_critical PASSED       [ 26%]
+tests/test_agent.py::test_unknown_token_fails_loudly PASSED              [ 31%]
+tests/test_helper_transport.py::test_helper_transport_parses_json PASSED [ 36%]
+tests/test_helper_transport.py::test_helper_http_error_raises PASSED     [ 42%]
+tests/test_helper_transport.py::test_helper_preferred_over_env_key PASSED [ 47%]
+tests/test_helper_transport.py::test_no_key_no_helper_is_mock PASSED     [ 52%]
+tests/test_helper_transport.py::test_category_name_mapping PASSED        [ 57%]
+tests/test_helper_transport.py::test_unscored_rules_when_sources_fail PASSED [ 63%]
+tests/test_helper_transport.py::test_evidence_dir_saves_responses PASSED [ 68%]
+tests/test_helper_transport.py::test_memo_tolerates_null_percentages PASSED [ 73%]
+tests/test_risk.py::test_safe_token_scores_low PASSED                    [ 78%]
+tests/test_risk.py::test_dangerous_token_scores_critical_with_flags PASSED [ 84%]
+tests/test_risk.py::test_score_is_capped_and_breakdown_sums PASSED       [ 89%]
+tests/test_risk.py::test_live_mint_authority_alone_adds_points PASSED    [ 94%]
+tests/test_risk.py::test_volatility_from_prices PASSED                   [100%]
+
+============================== 19 passed in 0.25s ==============================
